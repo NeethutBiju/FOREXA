@@ -1,4 +1,4 @@
-# FOREXA — Forecast Intelligence (SIH26081)
+# FOREXA — Forecast Intelligence
 **Adaptive & Explainable Hybrid AI–NWP Weather Forecast Dashboard for Kerala (14 Districts)**
 
 ---
